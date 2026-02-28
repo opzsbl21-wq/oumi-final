@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/assets/page": "app/dashboard/assets/page.js",
+  "/dashboard/lms/page": "app/dashboard/lms/page.js",
+  "/dashboard/rewards/page": "app/dashboard/rewards/page.js",
+  "/dashboard/team/page": "app/dashboard/team/page.js",
+  "/dashboard/orders/page": "app/dashboard/orders/page.js",
+  "/dashboard/wallet/page": "app/dashboard/wallet/page.js",
+  "/dashboard/products/page": "app/dashboard/products/page.js"
+}
